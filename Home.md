@@ -16,5 +16,6 @@ The **robust input system** allows the user to input custom signals for the plan
 ![](http://i.imgur.com/rAIbHXx.jpg)
 (Open in a new tab to enlarge the figure)
 
-The controller design system allows you to set PID constants and set min and max output values. In the figure below the voltage input to the plant is capped at 6V, the system input and outputs are plotted.
+The **controller design system** allows you to set PID constants and set min and max output values. In the figure below the voltage input to the plant is capped at 6V, the system input and outputs are plotted.
 ![](http://i.imgur.com/AJBQ51X.jpg)
+(Open in a new tab to enlarge the figure)
