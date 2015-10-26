@@ -11,7 +11,7 @@ Welcome to the **Zalez Control System** wiki!
 The **variable controller** feature allows the engineer to see how the response evolves with different controller variables. The figure below shows the response of a DC motor to a PID controller as the integral term changes from 0-100.
 ![](http://i.imgur.com/ZfALYpu.gif)
 _(Open in a new tab to enlarge the figure)_
-
+_________________________________________________________________
 The **robust input system** allows the user to input custom signals for the plant to follow. The figure below shows an electric DC motor response to a train of unit impulses.
 ![](http://i.imgur.com/rAIbHXx.jpg)
 _(Open in a new tab to enlarge the figure)_
