@@ -5,6 +5,7 @@ Welcome to the **Zalez Control System** wiki!
 
 
 **Features**
+
 The variable controller feature allows the engineer to see how the response evolves with different controller variables. The figure below shows the response of a DC motor to a PID controller as the integral term changes from 0-100.
 ![](http://i.imgur.com/ZfALYpu.gif)
 (Open in a new tab to enlarge the figure)
