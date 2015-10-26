@@ -15,7 +15,7 @@ _________________________________________________________________
 The **robust input system** allows the user to input custom signals for the plant to follow. The figure below shows an electric DC motor response to a train of unit impulses.
 ![](http://i.imgur.com/rAIbHXx.jpg)
 _(Open in a new tab to enlarge the figure)_
-
+_________________________________________________________________
 The **controller design system** allows you to set PID constants and set min and max output values. In the figure below the voltage input to the plant is capped at 6V, the system input and outputs are plotted.
 ![](http://i.imgur.com/AJBQ51X.jpg)
 _(Open in a new tab to enlarge the figure)_
