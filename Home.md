@@ -7,5 +7,5 @@ The variable controller feature allows the engineer to see how the response evol
 ![](http://i.imgur.com/ZfALYpu.gif)
 
 Input system allows the user to input custom signals for the plant to follow.
-![](http://i.imgur.com/7OqG8tm.jpg)
+![](http://i.imgur.com/rAIbHXx.jpg)
 
