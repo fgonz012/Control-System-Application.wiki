@@ -1,6 +1,6 @@
 Welcome to the **Zalez Controller Design Studio** wiki!
 
-![](http://i.imgur.com/UYAyTyt.jpg)
+![](https://camo.githubusercontent.com/1ef68895d275e0f6ace146d77aeca8e09142100d/687474703a2f2f692e696d6775722e636f6d2f5a66414c5970752e676966)
 **Zalez Controller Design Studio** is a GUI software that is able to simulate different PID controllers on a user-defined plant. Its purpose is to facilitate and expedite PID controller design for engineers. An input system allows the engineer to quickly assess and plot the plant response to various different input signals. The engineer is also able to define changing variables and analyze animations about the system response. Future releases will allow the user to choose plant response goals (maximum overshoot, settling time, etc)  and have the program design a controller based on these goals. Programming is done in Python.
 
 
